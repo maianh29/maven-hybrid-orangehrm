@@ -3,7 +3,10 @@
 <suite name="OrangeHRM - UI Automation Test" verbose="1" >
     <test name="Run on FireFox browser" >
         <classes>
-            <class name="ui.orangehrm.user.Login_01" />
+            <class name="ui.orangehrm.user.Login_01_DRY" />
+            <class name="ui.orangehrm.user.Login_02_BasePage_I_Initial" />
+            <class name="ui.orangehrm.user.Login_02_BasePage_II_Static" />
+            <class name="ui.orangehrm.user.Login_02_BasePage_III_Extends" />
         </classes>
     </test>
 </suite>
