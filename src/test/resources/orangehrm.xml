@@ -1,12 +1,29 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
 
 <suite name="OrangeHRM - UI Automation Test" verbose="1" >
-    <test name="Run on FireFox browser" >
+
+
+    <!--đặt ở cấp suite (ngoài <test>), nên mọi test đều dùng chung URL.-->
+    <parameter name="appUrl" value="https://opensource-demo.orangehrmlive.com"></parameter>
+
+    <test name="Run on FIREFOX browser" >
+        <parameter name="browser" value="Firefox"></parameter>
         <classes>
-            <class name="ui.orangehrm.user.Login_01_DRY" />
-            <class name="ui.orangehrm.user.Login_02_BasePage_I_Initial" />
-            <class name="ui.orangehrm.user.Login_02_BasePage_II_Static" />
-            <class name="ui.orangehrm.user.Login_02_BasePage_III_Extends" />
+            <class name="ui.orangehrm.user.Login_03_Multiple_Browser" />
+        </classes>
+    </test>
+
+    <test name="Run on CHROME browser" >
+        <parameter name="browser" value="Chrome"></parameter>
+        <classes>
+            <class name="ui.orangehrm.user.Login_03_Multiple_Browser" />
+        </classes>
+    </test>
+
+    <test name="Run on EDGE browser" >
+        <parameter name="browser" value="Edge"></parameter>
+        <classes>
+            <class name="ui.orangehrm.user.Login_03_Multiple_Browser" />
         </classes>
     </test>
 </suite>
